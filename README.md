@@ -92,6 +92,10 @@ Authorization: Bearer <JWT_TOKEN>
 * Stateless Authentication
 * Role-Based Access Control
 
+Author
+
+Rajesh Dakuri
+
 ## Run
 
 ```bash
