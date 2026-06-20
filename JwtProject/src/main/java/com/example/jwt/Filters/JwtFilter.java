@@ -38,7 +38,7 @@ public class JwtFilter extends OncePerRequestFilter {
 
     @Override
     protected boolean shouldNotFilter(HttpServletRequest request) throws ServletException {
-        return request.getServletPath().equals("/User/save");
+        return request.getServletPath().equals("/user/save");
     }
 }
 
