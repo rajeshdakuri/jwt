@@ -58,19 +58,21 @@ public class Securityconfig {
      * so that it knows from where it should fetch user details.
      * @return
      */
-    @Bean
-    public UserDetailsService userDetailsService()
-    {
-        return new UserInfoDetailService();
-    }
+    //no need to register these beans manually in latest spring boot versions. 
+    //daoauthentication provider automatically considers customuserdetailsservice if there is any similarly for password encoder as well
+    // @Bean
+    // public UserDetailsService userDetailsService()
+    // {
+    //     return new UserInfoDetailService();
+    // }
 
-    @Bean
-    public AuthenticationProvider authenticationProvider()
-    {
-        DaoAuthenticationProvider daoAuthenticationProvider = new DaoAuthenticationProvider(userDetailsService());
-        daoAuthenticationProvider.setPasswordEncoder(passwordEncoder());
-        return daoAuthenticationProvider;
-    }
+    // @Bean
+    // public AuthenticationProvider authenticationProvider()
+    // {
+    //     DaoAuthenticationProvider daoAuthenticationProvider = new DaoAuthenticationProvider(userDetailsService());
+    //     daoAuthenticationProvider.setPasswordEncoder(passwordEncoder());
+    //     return daoAuthenticationProvider;
+    // }
 
     @Bean
     public AuthenticationManager authenticationManager(AuthenticationConfiguration configuration) throws Exception
